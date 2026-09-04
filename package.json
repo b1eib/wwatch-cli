@@ -1,0 +1,19 @@
+{
+  "name": "wwatch-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Poll an address balance over JSON-RPC and log deltas.",
+  "author": "b1eib",
+  "license": "MIT",
+  "bin": {
+    "wwatch": "src/cli.ts"
+  },
+  "scripts": {
+    "watch": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
